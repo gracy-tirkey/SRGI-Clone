@@ -1,0 +1,104 @@
+{
+    "BTech_Programme": [
+        {
+        "Course": "COMPUTER SCIENCE & ENGINEERING",
+        "Top_Recruiters": "IBM, Accenture, Google, HCL",
+        "Total_Intake": 180
+        },
+        {
+        "Course": "COMPUTER SCIENCE & ENGINEERING (AI)",
+        "Top_Recruiters": "IBM, Accenture, Google, HCL",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "COMPUTER SCIENCE & ENGINEERING (AI & ML)",
+        "Top_Recruiters": "IBM, Accenture, Google, HCL",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "COMPUTER SCIENCE & ENGINEERING (Data Science)",
+        "Top_Recruiters": "IBM, Accenture, Google, HCL",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "INFORMATION TECHNOLOGY",
+        "Top_Recruiters": "IBM, Accenture, Google, HCL",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "ELECTRONICS & COMMUNICATION ENGG.",
+        "Top_Recruiters": "Sony, Airtel, JIO",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "ELECTRICAL & ELECTRONICS ENGINEERING",
+        "Top_Recruiters": "ABB, Havels, Bajaj",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "AGRICULTURE ENGINEERING",
+        "Top_Recruiters": "Mahindra",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "BIO-TECHNOLOGY ENGINEERING",
+        "Top_Recruiters": "Dabur, Biocon, Dr. Reddy's",
+        "Total_Intake": 180
+        },
+        {
+        "Course": "MECHANICAL ENGINEERING",
+        "Top_Recruiters": "Tata, Mahindara, Godrej",
+        "Total_Intake": 60
+        },
+        {
+        "Course": "CIVIL ENGINEERING",
+        "Top_Recruiters": "Mahindra, Jaypee, DLF",
+        "Total_Intake": 60
+        }
+    ],
+    "MTech_Programme": [
+        {
+        "Course": "COMPUTER SCIENCE & ENGINEERING",
+        "Top_Recruiters": "IBM, Accenture, Google, HCL",
+        "Total_Intake": 18
+        },
+        {
+        "Course": "PRODUCTION ENGINEERING (PE)",
+        "Top_Recruiters": "",
+        "Total_Intake": 18
+        }
+    ],
+    "MBA_Programme": [
+        {
+        "Course": "Marketing, Human Resource, Finance, International Business, Information Technology",
+        "Top_Recruiters": "",
+        "Total_Intake": 240
+        }
+    ],
+    "iMBA_Programme": [
+        {
+        "Course": "Marketing, Human Resource, Finance, International Business, Information Technology",
+        "Top_Recruiters": "",
+        "Total_Intake": 30
+        }
+    ],
+    "BVoc_Programme": [
+        {
+        "Course": "AUTOMOBILE ENGINEERING",
+        "Duration": "3 Years",
+        "Top_Recruiters": "",
+        "Total_Intake": 30
+        },
+        {
+        "Course": "SOFTWARE DEVELOPMENT",
+        "Duration": "3 Years",
+        "Top_Recruiters": "",
+        "Total_Intake": 30
+        },
+        {
+        "Course": "Banking Financial Services & Insurance",
+        "Top_Recruiters": "",
+        "Total_Intake": 120
+        }
+    ]
+}

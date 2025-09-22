@@ -1,0 +1,23 @@
+{
+    "MBA_Programme": [
+        {
+        "Course": "Marketing, Human Resource, Finance, International Business, Information Technology",
+        "Top_Recruiters": "",
+        "Total_Intake": 240
+        }
+    ],
+    "iMBA_Programme": [
+        {
+        "Course": "Marketing, Human Resource, Finance, International Business, Information Technology",
+        "Top_Recruiters": "",
+        "Total_Intake": 30
+        }
+    ],
+    "BVoc_Programme": [
+        {
+        "Course": "Banking Financial Services & Insurance",
+        "Top_Recruiters": "",
+        "Total_Intake": 120
+        }
+    ]
+}
